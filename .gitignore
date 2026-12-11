@@ -1,0 +1,6 @@
+build/
+cmake-build-*/
+.idea/
+maski_save.txt
+maski_stats.txt
+*.tmp
